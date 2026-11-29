@@ -18,8 +18,8 @@
 
 ## 4. Integration
 
-- [ ] 4.1 Run the full suite (`.venv/Scripts/python -m pytest`) and confirm it passes.
-- [ ] 4.2 Add a test run 4 watch item to `ROADMAP.md`: on a seeded confounded design, MELCHIOR-1 alone vetoes with a claim-level fix, and a disputed Blocker goes to the user. Mark the ROADMAP item `done` once archived.
+- [x] 4.1 Run the full suite (`.venv/Scripts/python -m pytest`) and confirm it passes.
+- [x] 4.2 Add a test run 4 watch item to `ROADMAP.md`: on a seeded confounded design, MELCHIOR-1 alone vetoes with a claim-level fix, and a disputed Blocker goes to the user. Mark the ROADMAP item `done` once archived.
 
 ## Workflow follow-up
 

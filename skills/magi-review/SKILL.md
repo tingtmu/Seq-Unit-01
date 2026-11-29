@@ -5,7 +5,7 @@ description: Review a code change in a bioinformatics project at a depth matched
 
 # magi-review: risk-scaled review with a three-seat vote
 
-Named after the MAGI, three supercomputers in Evangelion that decide by majority vote. MELCHIOR-1 judges scientific validity, BALTHASAR-2 safety, and CASPER-3 craftsmanship.
+Named after the MAGI, three supercomputers in Evangelion; here any seat's Blocker is a veto. MELCHIOR-1 judges scientific validity, BALTHASAR-2 safety, and CASPER-3 craftsmanship.
 
 ## 1. Pick the diff range
 
@@ -40,11 +40,11 @@ Do not include your own conversation, reasoning, or opinion of the change.
 
 ## 5. Aggregate the vote (CRITICAL)
 
-1. **Veto:** if BALTHASAR-2 votes `REJECT (hard rule N)`, the outcome is **REJECT**, whatever the others say.
-2. Otherwise count votes. CONDITIONAL is tallied as APPROVE; its required fixes are listed under the outcome.
-3. The majority of the three (2 of 3) decides.
+1. **Veto:** if any seat has an unresolved Blocker, the outcome is **REJECT**, whatever the other votes. Name the seat and the Blocker, with `(hard rule N)` when it cites one.
+2. Otherwise the outcome is **APPROVE**, with each CONDITIONAL seat's required fixes listed under it.
+3. Show each seat's vote and the tally as seat opinion; the tally does not set the outcome.
 
-The vote decides the outcome only. **Every seat's findings are reported**, including the minority's.
+**Every seat's findings are reported**, including those from seats whose vote did not set the outcome.
 
 ## 6. Report
 
@@ -57,7 +57,7 @@ MAGI review: <range>, level CRITICAL (rule 1: scripts/de.R)
 | BALTHASAR-2 | REJECT (hard rule 2), veto    | …                    |
 | CASPER-3    | CONDITIONAL (required: …)     | …                    |
 
-Tally: 1 APPROVE · 1 CONDITIONAL · 1 REJECT → Outcome: REJECT (veto)
+Tally: 1 APPROVE · 1 CONDITIONAL · 1 REJECT → Outcome: REJECT (veto: BALTHASAR-2 Blocker, hard rule 2)
 Required fixes: … (CASPER-3)
 
 Blockers / Fixes / Nits / Pre-existing: merged and de-duplicated, each with file:line, evidence, fix, and the seat(s) that raised it.
@@ -70,4 +70,4 @@ For STANDARD, show the single vote, the three lens paragraphs, and the findings.
 
 ## 7. After the review
 
-Handle the findings by `references/receiving-feedback.md`: verify each one, fix the confirmed ones, push back on the wrong ones with evidence. Then run **at most one** re-review: only the seats with open findings, on the fix diff only, with the settled findings listed so they are not raised again. Skipping it is fine when every fix is small and already checked (for example, a new test that passes, or an optional Nit left alone); say in the report that it was skipped and why. Run it when a fix changed logic or resolved a Blocker. Any remaining disagreement, including a required fix from a CONDITIONAL vote that the author declines, goes to the user for an explicit ruling.
+Handle the findings by `references/receiving-feedback.md`: verify each one, fix the confirmed ones, push back on the wrong ones with evidence. Then run **at most one** re-review: only the seats with open findings, on the fix diff only, with the settled findings listed so they are not raised again. Skipping it is fine when every fix is small and already checked (for example, a new test that passes, or an optional Nit left alone); say in the report that it was skipped and why. Run it when a fix changed logic or resolved a Blocker. Only a fix or the user's explicit ruling clears a Blocker from any seat; the author's pushback alone does not. Any remaining disagreement, including a required fix from a CONDITIONAL vote that the author declines, goes to the user for an explicit ruling.

@@ -9,4 +9,4 @@ The author is the agent (or person) who wrote the change. Review findings are cl
 5. **One re-review, scoped.** After fixes, at most one re-review runs, on the fix diff only (`git diff <pre-fix>..<post-fix>`). The re-review brief lists the settled findings; they are not raised again.
 6. **Pre-existing findings** are reported to the user, not fixed in this change unless the user asks.
 7. **Disagreement after the re-review.** If the author and a reviewer still disagree, do not loop. Present both positions with evidence to the user, who gives an explicit ruling. Record the ruling in the review report.
-8. **Hard-rule findings** (BALTHASAR veto) are never dismissed by the author alone; disputing one requires the user's explicit ruling.
+8. **Blockers** (from any seat, hard-rule findings included) are never dismissed by the author alone. Only a fix or the user's explicit ruling clears a Blocker; disputing one requires that ruling.

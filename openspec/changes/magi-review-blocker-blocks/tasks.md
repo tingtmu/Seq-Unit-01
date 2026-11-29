@@ -7,8 +7,8 @@
 
 ## 2. Skill flow and feedback rules
 
-- [ ] 2.1 In `skills/magi-review/SKILL.md`, rewrite step 5: any unresolved Blocker from any seat is a veto (outcome REJECT, naming the seat and the Blocker, with `(hard rule N)` when it cites one); otherwise APPROVE, with CONDITIONAL seats' required fixes listed; the tally is shown as seat opinion. Remove "the majority of the three decides". Update the intro line, the report example's outcome line, and line 47 ("including the minority's" becomes "including those from seats whose vote did not set the outcome"). Verify by reading that no "majority", "minority", or "2 of 3" remains in the skill folder (`grep -rn "majority\|minority\|2 of 3" skills/magi-review`).
-- [ ] 2.2 In step 7 of `SKILL.md` and rule 8 of `references/receiving-feedback.md`, extend the user-ruling rule from hard-rule findings to every Blocker: only a fix or the user's explicit ruling clears a Blocker. Verify both files say so and that rule 2 (push back with evidence) is unchanged.
+- [x] 2.1 In `skills/magi-review/SKILL.md`, rewrite step 5: any unresolved Blocker from any seat is a veto (outcome REJECT, naming the seat and the Blocker, with `(hard rule N)` when it cites one); otherwise APPROVE, with CONDITIONAL seats' required fixes listed; the tally is shown as seat opinion. Remove "the majority of the three decides". Update the intro line, the report example's outcome line, and line 47 ("including the minority's" becomes "including those from seats whose vote did not set the outcome"). Verify by reading that no "majority", "minority", or "2 of 3" remains in the skill folder (`grep -rn "majority\|minority\|2 of 3" skills/magi-review`).
+- [x] 2.2 In step 7 of `SKILL.md` and rule 8 of `references/receiving-feedback.md`, extend the user-ruling rule from hard-rule findings to every Blocker: only a fix or the user's explicit ruling clears a Blocker. Verify both files say so and that rule 2 (push back with evidence) is unchanged.
 
 ## 3. Docs that describe the vote
 

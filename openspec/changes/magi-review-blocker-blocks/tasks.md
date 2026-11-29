@@ -2,8 +2,8 @@
 
 ## 1. Seat briefs
 
-- [ ] 1.1 In `skills/magi-review/references/seat-briefs.md` Common header, change the Blocker tag: a Blocker needs a concrete Fix, which may change the claim instead of the code (drop it, or relabel it as descriptive or within one batch) when no code change can fix the flaw; tag it Fix only if no concrete fix of either kind exists. Verify `test_common_header_has_finding_format` passes.
-- [ ] 1.2 In the BALTHASAR-2 section, replace "Your hard-rule REJECT is a veto over the other seats" with wording that any seat's Blocker is a veto, keeping the `(hard rule N)` label. Verify `test_balthasar_veto` passes.
+- [x] 1.1 In `skills/magi-review/references/seat-briefs.md` Common header, change the Blocker tag: a Blocker needs a concrete Fix, which may change the claim instead of the code (drop it, or relabel it as descriptive or within one batch) when no code change can fix the flaw; tag it Fix only if no concrete fix of either kind exists. Verify `test_common_header_has_finding_format` passes.
+- [x] 1.2 In the BALTHASAR-2 section, replace "Your hard-rule REJECT is a veto over the other seats" with wording that any seat's Blocker is a veto, keeping the `(hard rule N)` label. Verify `test_balthasar_veto` passes.
 
 ## 2. Skill flow and feedback rules
 

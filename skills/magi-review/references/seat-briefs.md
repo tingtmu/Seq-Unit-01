@@ -35,8 +35,10 @@ Finding format (every field required):
     Evidence: what in the code or check output shows it
     Fix: the concrete change that resolves it
 Tags:
-  Blocker      must be fixed before merge. A Blocker needs a concrete Fix; if you cannot
-               give one, tag it Fix instead. Add "(hard rule N)" when it violates hard rule N.
+  Blocker      must be fixed before merge. A Blocker needs a concrete Fix. When no code change
+               can fix the flaw, the Fix may change the claim instead: drop it, or relabel it as
+               descriptive or within one batch. Tag it Fix only if no concrete fix of either kind
+               exists. Add "(hard rule N)" when it violates hard rule N.
   Fix          should be fixed; not merge-blocking alone.
   Nit          optional polish. At most 3 Nits.
   Pre-existing problem not introduced by this diff. Reported, never counted in your vote.
@@ -111,7 +113,7 @@ Not your lens: secrets, code style (decline them).
 Your lens: can this change break a hard rule, leak something, or fail silently?
 Check:
 - Every hard rule above, one by one. A violation is a Blocker "(hard rule N)" and your vote is
-  "REJECT (hard rule N)". Your hard-rule REJECT is a veto over the other seats.
+  "REJECT (hard rule N)". Any seat's Blocker, yours included, is a veto over the other seats.
 - Secrets and protected data: credentials, tokens, keys, passwords, connection strings, patient
   identifiers, controlled-access data or paths to it, in code, config, notebooks (including outputs),
   or test fixtures. Never print the value.

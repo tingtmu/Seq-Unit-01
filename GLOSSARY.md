@@ -68,7 +68,7 @@ _Codename_: Angel (an out-of-sync folder is the threat the sync-ratio report fin
 ### Reviewing a change (`magi-review`)
 
 **MAGI**:
-The three-seat review panel for critical changes. Named for the three supercomputers in Evangelion that decide by majority vote.
+The three-seat review panel for critical changes. Named for the three supercomputers in Evangelion; here any seat's Blocker vetoes.
 _Avoid_: review board, committee, council
 
 **Seat**:
@@ -88,7 +88,7 @@ A seat's verdict on a change: APPROVE, CONDITIONAL (approve if its required fixe
 _Avoid_: ballot, score, rating
 
 **Veto**:
-A REJECT from BALTHASAR-2 that cites a hard rule, which makes the outcome REJECT whatever the other votes are.
+An unresolved Blocker from any seat, which makes the outcome REJECT whatever the other votes are.
 _Avoid_: override, block
 
 **Escalation**:

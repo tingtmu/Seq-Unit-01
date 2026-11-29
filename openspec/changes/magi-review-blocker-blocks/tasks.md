@@ -14,7 +14,7 @@
 
 - [x] 3.1 Update the `magi-review` row in `README.md`: in the description cell, replace "A 2/3 majority wins; BALTHASAR can veto on hard-rule violations" with "any seat's Blocker is a veto"; in the theme cell, keep "named for the MAGI" but add that here any seat's Blocker vetoes. Also update the review line about raw data if it still says only hard-rule violations veto. Verify `grep -n "majority" README.md` returns nothing.
 - [x] 3.2 Update two GLOSSARY entries: "MAGI" (named for the Evangelion supercomputers; here any seat's Blocker vetoes) and "Veto" (an unresolved Blocker from any seat, which makes the outcome REJECT whatever the other votes are). Verify neither entry says majority or limits the veto to BALTHASAR-2.
-- [ ] 3.3 Update the Purpose line of `openspec/specs/code-review/spec.md` ("three-seat majority vote" becomes "three-seat review where any seat's Blocker is a veto"). Verify `openspec validate magi-review-blocker-blocks --strict` passes.
+- [x] 3.3 Update the Purpose line of `openspec/specs/code-review/spec.md` ("three-seat majority vote" becomes "three-seat review where any seat's Blocker is a veto"). Verify `openspec validate magi-review-blocker-blocks --strict` passes.
 
 ## 4. Integration
 

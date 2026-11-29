@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Provides zero-trust code review for bioinformatics projects at a cost proportional to risk, combining scientific-validity, safety, and craftsmanship lenses, with a three-seat majority vote for critical changes.
+Provides zero-trust code review for bioinformatics projects at a cost proportional to risk, combining scientific-validity, safety, and craftsmanship lenses, with a three-seat review where any seat's Blocker is a veto for critical changes.
 
 ## Requirements
 

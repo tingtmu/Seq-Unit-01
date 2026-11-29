@@ -10,7 +10,7 @@ In a CRITICAL review, a majority vote can approve a change while one seat still 
 - **The safety veto is folded in.** A hard-rule violation is a Blocker, so the separate safety-veto requirement is subsumed. The report still labels a hard-rule REJECT with `(hard rule N)`.
 - **A Blocker keeps its tag when no code fix exists.** Its Fix may change the claim instead of the code: drop it, or relabel it as descriptive or within one batch. A Blocker still needs a concrete fix; "be careful" is not one.
 - **Only a fix or the user clears a Blocker.** The author may push back with evidence as before, but a disputed Blocker from any seat goes to the user for a ruling. Today this protection applies to hard-rule findings only.
-- Docs follow: magi-review `SKILL.md` (intro, step 5, report example), `seat-briefs.md` (tags, BALTHASAR-2 line), `receiving-feedback.md` rule 8, README skill table, GLOSSARY "MAGI" entry, and the `code-review` spec Purpose.
+- Docs follow: magi-review `SKILL.md` (intro, step 5, report example), `seat-briefs.md` (tags, BALTHASAR-2 line), `receiving-feedback.md` rule 8, README skill table, GLOSSARY "MAGI" and "Veto" entries, and the `code-review` spec Purpose.
 
 ## Capabilities
 

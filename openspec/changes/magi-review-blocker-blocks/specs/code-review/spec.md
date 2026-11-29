@@ -19,7 +19,7 @@ At CRITICAL, three independent seats SHALL review the same change in parallel: M
 
 #### Scenario: Vote tally shown
 - **WHEN** a CRITICAL review completes
-- **THEN** the report shows each seat's vote and the tally, and states which Blocker, if any, set the outcome
+- **THEN** the report shows each seat's vote and the tally, states which Blocker, if any, set the outcome, and reports every seat's findings, including those from seats whose vote did not set the outcome
 
 #### Scenario: Conditional vote decides
 - **WHEN** MELCHIOR votes CONDITIONAL, CASPER votes APPROVE, and BALTHASAR votes APPROVE

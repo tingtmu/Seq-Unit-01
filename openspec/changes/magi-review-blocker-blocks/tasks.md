@@ -7,13 +7,13 @@
 
 ## 2. Skill flow and feedback rules
 
-- [ ] 2.1 In `skills/magi-review/SKILL.md`, rewrite step 5: any unresolved Blocker from any seat is a veto (outcome REJECT, naming the seat and the Blocker, with `(hard rule N)` when it cites one); otherwise APPROVE, with CONDITIONAL seats' required fixes listed; the tally is shown as seat opinion. Remove "the majority of the three decides". Update the intro line and the report example's outcome line. Verify by reading that no "majority" or "2 of 3" remains in the skill folder (`grep -rn "majority\|2 of 3" skills/magi-review`).
+- [ ] 2.1 In `skills/magi-review/SKILL.md`, rewrite step 5: any unresolved Blocker from any seat is a veto (outcome REJECT, naming the seat and the Blocker, with `(hard rule N)` when it cites one); otherwise APPROVE, with CONDITIONAL seats' required fixes listed; the tally is shown as seat opinion. Remove "the majority of the three decides". Update the intro line, the report example's outcome line, and line 47 ("including the minority's" becomes "including those from seats whose vote did not set the outcome"). Verify by reading that no "majority", "minority", or "2 of 3" remains in the skill folder (`grep -rn "majority\|minority\|2 of 3" skills/magi-review`).
 - [ ] 2.2 In step 7 of `SKILL.md` and rule 8 of `references/receiving-feedback.md`, extend the user-ruling rule from hard-rule findings to every Blocker: only a fix or the user's explicit ruling clears a Blocker. Verify both files say so and that rule 2 (push back with evidence) is unchanged.
 
 ## 3. Docs that describe the vote
 
-- [ ] 3.1 Update the `magi-review` row in `README.md` (replace "A 2/3 majority wins; BALTHASAR can veto on hard-rule violations" with "any seat's Blocker is a veto"), and the review line about raw data if it still says only hard-rule violations veto. Verify `grep -n "majority" README.md` finds nothing about the review outcome.
-- [ ] 3.2 Update the GLOSSARY "MAGI" entry so it matches: named for the Evangelion supercomputers, and here any seat's Blocker vetoes. Verify the entry no longer says the panel decides by majority vote.
+- [ ] 3.1 Update the `magi-review` row in `README.md`: in the description cell, replace "A 2/3 majority wins; BALTHASAR can veto on hard-rule violations" with "any seat's Blocker is a veto"; in the theme cell, keep "named for the MAGI" but add that here any seat's Blocker vetoes. Also update the review line about raw data if it still says only hard-rule violations veto. Verify `grep -n "majority" README.md` returns nothing.
+- [ ] 3.2 Update two GLOSSARY entries: "MAGI" (named for the Evangelion supercomputers; here any seat's Blocker vetoes) and "Veto" (an unresolved Blocker from any seat, which makes the outcome REJECT whatever the other votes are). Verify neither entry says majority or limits the veto to BALTHASAR-2.
 - [ ] 3.3 Update the Purpose line of `openspec/specs/code-review/spec.md` ("three-seat majority vote" becomes "three-seat review where any seat's Blocker is a veto"). Verify `openspec validate magi-review-blocker-blocks --strict` passes.
 
 ## 4. Integration

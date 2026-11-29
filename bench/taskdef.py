@@ -93,7 +93,9 @@ def run_hidden(task, stage, module, python=None, junit=None, tests=None, timeout
     """Run the stage's hidden tests against a module file, from the task's hidden/ folder."""
     hidden = Path(task) / "hidden"
     cmd = [str(python or sys.executable), "-m", "pytest", "-q", "-p", "no:cacheprovider",
-           "--rootdir", str(hidden), "-c", os.devnull, *(tests or HIDDEN_FILES[stage])]
+           "--rootdir", str(hidden), "-c", os.devnull,
+           # Without --confcutdir pytest looks for conftest.py in every parent folder: ~5 s on Windows.
+           "--confcutdir", str(hidden), *(tests or HIDDEN_FILES[stage])]
     if junit:
         cmd += ["--junitxml", str(junit)]
     return subprocess.run(cmd, cwd=hidden, capture_output=True, text=True, encoding="utf-8",
